@@ -16,6 +16,7 @@
 <text x="725.96" y="94" font-size="13" fill="#8e979b">set</text>
 <text x="792.83" y="94" font-size="13" fill="#8e979b">out</text>
 <text x="876.42" y="94" font-size="13" fill="#8e979b">nov</text>
+<text x="943.28" y="94" font-size="13" fill="#8e979b">dez</text>
 <text x="40" y="133.93" font-size="12" fill="#8e979b">seg</text>
 <text x="40" y="167.37" font-size="12" fill="#8e979b">qua</text>
 <text x="40" y="200.8" font-size="12" fill="#8e979b">sex</text>
@@ -71,7 +72,7 @@
 <g class="in pop" style="animation-delay:1.28s"><rect x="893.13" y="106" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="893.13" y="122.72" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="893.13" y="139.43" width="13.22" height="13.22" fill="#39d353" rx="2.5"/><rect x="893.13" y="156.15" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="893.13" y="172.87" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="893.13" y="189.58" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="893.13" y="206.3" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/></g>
 <g class="in pop" style="animation-delay:1.3s"><rect x="909.85" y="106" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="909.85" y="122.72" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="909.85" y="139.43" width="13.22" height="13.22" fill="#39d353" rx="2.5"/><rect x="909.85" y="156.15" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="909.85" y="172.87" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="909.85" y="189.58" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="909.85" y="206.3" width="13.22" height="13.22" fill="#161b22" rx="2.5"/></g>
 <g class="in pop" style="animation-delay:1.32s"><rect x="926.57" y="106" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="926.57" y="122.72" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="926.57" y="139.43" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="926.57" y="156.15" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="926.57" y="172.87" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="926.57" y="189.58" width="13.22" height="13.22" fill="#0e4429" rx="2.5"/><rect x="926.57" y="206.3" width="13.22" height="13.22" fill="#161b22" rx="2.5"/></g>
-<g class="in pop" style="animation-delay:1.34s"><rect x="943.28" y="106" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="943.28" y="122.72" width="13.22" height="13.22" fill="#161b22" rx="2.5"/></g>
+<g class="in pop" style="animation-delay:1.34s"><rect x="943.28" y="106" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="943.28" y="122.72" width="13.22" height="13.22" fill="#161b22" rx="2.5"/><rect x="943.28" y="139.43" width="13.22" height="13.22" fill="#161b22" rx="2.5"/></g>
 <text x="837" y="251.02" font-size="12" fill="#8e979b" text-anchor="end">menos</text>
 <rect x="845" y="241.02" width="11" height="11" fill="#161b22" rx="2"/>
 <rect x="860" y="241.02" width="11" height="11" fill="#0e4429" rx="2"/>
